@@ -1,0 +1,105 @@
+
+.padre{
+
+    padding: 3pc;
+}
+
+
+.hijo1{
+
+    padding: 10px;
+    background: red;
+    inline-size: auto;
+    block-size: 90px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+}
+
+.hijo2{
+
+    background: yellow;
+    inline-size: auto;
+    block-size: 120px;
+    padding: 20px;
+
+}
+
+.caja1{
+
+    background: blue;
+    inline-size: auto;
+    block-size: 40px;
+    border: 5px solid black;
+    margin-block-end: 10px;
+    border-style: dashed;
+    
+}
+
+.caja2{
+
+    background: blue;
+    inline-size: auto;
+    block-size: 40px;
+    border: 5px solid black;
+    margin-block-end: 10px;
+    border-style: dotted;
+    
+}
+
+.hijo3{
+
+    background: green;
+    inline-size: auto;
+    block-size: 150px;
+    padding: 10px;
+    
+    
+    
+}
+
+.c1{
+
+    background: greenyellow;
+    padding: 20px;
+    inline-size: auto;
+    block-size: auto;
+    border: 3px solid black;
+    
+}
+
+.hijo4{
+
+    background: rgb(0, 217, 255);
+    inline-size: auto;
+    block-size: 150px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.c2{
+
+    padding: 5px;
+    inline-size: auto;
+    block-size: auto;
+    border-radius: 100%;
+    border: 3px solid black;
+    
+}
+
+.tr1{
+
+    background: red;
+}
+
+.tr2{
+
+    background: yellow;
+}
+
+.tr3{
+
+    background: rgb(33, 239, 33);
+}
